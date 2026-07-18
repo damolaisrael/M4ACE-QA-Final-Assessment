@@ -15,7 +15,7 @@ The project implements two required user flows using both:
 
 Expand Testing – Notes Application
 
-practice.expandtesting.com/notes/app/
+https://practice.expandtesting.com/notes/app/
 
 ---
 
