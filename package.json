@@ -1,0 +1,19 @@
+{
+  "description": "M4ACE QA Final Assessment - Cypress Web Automation",
+  "author": "Adedamola Adedipe",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "plain": "cypress run --spec \"cypress/e2e/plain-tests/*.cy.js\"",
+    "pom": "cypress run --spec \"cypress/e2e/pom-tests/*.cy.js\"",
+    "test": "npm run cy:run"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.18.1"
+  }
+}
