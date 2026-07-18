@@ -65,9 +65,15 @@ npm -v
 1. Download and extract the project folder (if provided as a ZIP) or
 2. Open Visual Studio Code (or your preferred IDE) on your computer system.
 3. Open a terminal on your vscode.
-4. git clone https://github.com/damolaisrael/M4ACE-QA-Final-Assessment.git
-5. cd M4ACE-QA-Final-Assessment
+4. Clone the project from GitHub
+```bash
+git clone https://github.com/damolaisrael/M4ACE-QA-Final-Assessment.git
+```
+5. Navigate to the directory:
 
+```bash
+cd M4ACE-QA-Final-Assessment
+```
 6. Install all required dependencies:
 
 ```bash
